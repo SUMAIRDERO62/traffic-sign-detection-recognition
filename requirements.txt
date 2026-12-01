@@ -1,0 +1,6 @@
+# Traffic Sign Detection and Recognition - CPU-only, image input
+# PyTorch is installed separately first (see README.md setup steps).
+ultralytics
+opencv-python
+numpy
+pyyaml
