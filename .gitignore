@@ -1,0 +1,49 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset images and labels
+data/raw/*
+data/processed/traffic-sign-yolo/train/
+data/processed/traffic-sign-yolo/valid/
+data/processed/traffic-sign-yolo/test/
+
+# Keep dataset configuration
+!data/processed/traffic-sign-yolo/data.yaml
+
+# Model weights
+models/*.pt
+models/*.pth
+models/*.onnx
+
+# Outputs
+outputs/*
+runs/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+data/*.zip
