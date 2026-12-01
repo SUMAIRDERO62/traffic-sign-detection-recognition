@@ -4,3 +4,4 @@ ultralytics
 opencv-python
 numpy
 pyyaml
+streamlit==1.67.0
